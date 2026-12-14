@@ -1,6 +1,6 @@
 """Wrap GitHub-rendered README HTML in a frame that resembles the profile page (dark / light).
 
-    gh api markdown -F text=@README.md -f mode=gfm -f context=IwataHiroki0827/IwataHiroki0827 > rendered.html
+    gh api markdown -F text=@README.md -f mode=gfm -f context=WataWataRoki/WataWataRoki > rendered.html
     python scripts/make_preview.py rendered.html            # -> preview.html (gitignored)
 
 The theme follows prefers-color-scheme, so emulate dark/light in the browser to see both.
@@ -18,7 +18,7 @@ TEMPLATE = """<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>preview: IwataHiroki0827 profile README</title>
+<title>preview: WataWataRoki profile README</title>
 <style>
   :root { --bg:#ffffff; --fg:#1f2328; --muted:#59636e; --border:#d1d9e0; --box:#ffffff; --av:#eaeef2; }
   @media (prefers-color-scheme: dark) {
@@ -50,10 +50,10 @@ TEMPLATE = """<!doctype html>
 </style>
 </head>
 <body>
-<div class="top">github.com/IwataHiroki0827 (preview)</div>
+<div class="top">github.com/WataWataRoki (preview)</div>
 <div class="wrap">
-  <aside class="side"><div class="avatar"></div><div><h1>ROKI_NUO_SAIKYOU</h1><div class="login">IwataHiroki0827</div></div></aside>
-  <main class="main"><div class="box"><div class="label">IwataHiroki0827 / README.md</div>
+  <aside class="side"><div class="avatar"></div><div><h1>ROKI_NUO_SAIKYOU</h1><div class="login">WataWataRoki</div></div></aside>
+  <main class="main"><div class="box"><div class="label">WataWataRoki / README.md</div>
   <article class="markdown-body">
 __BODY__
   </article></div></main>
