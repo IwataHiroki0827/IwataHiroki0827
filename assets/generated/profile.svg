@@ -37,7 +37,7 @@
     <rect width="500" height="300" fill="#0b1022"/>
     <rect x="10" y="10" width="480" height="280" rx="8" fill="none" stroke="#dfe4ff" stroke-opacity="0.75" stroke-width="2"/>
     <text x="26" y="44" font-size="20" font-weight="800" letter-spacing="3" fill="url(#neon)" filter="url(#glow)">ID CARD</text>
-    <text x="474" y="44" text-anchor="end" fill="#8a90b8" font-size="12">@IwataHiroki0827</text>
+    <text x="474" y="44" text-anchor="end" fill="#8a90b8" font-size="12">@WataWataRoki</text>
 
     <path d="M38 64 c-7 0 -12 5 -12 12 c0 9 12 21 12 21 s12 -12 12 -21 c0 -7 -5 -12 -12 -12 z" fill="none" stroke="#ff8c69" stroke-width="2.5" filter="url(#glow)"/>
     <circle cx="38" cy="76" r="4" fill="#ff8c69"/>
